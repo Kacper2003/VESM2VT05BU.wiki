@@ -1,1 +1,1 @@
-[.](https://github.com/Kacper2003/VESM2VT05BU/wiki/Lesson-15:-JOYSTICK)
+[Lesson 15: JOYTSTICK](https://github.com/Kacper2003/VESM2VT05BU/wiki/Lesson-15:-JOYSTICK)
